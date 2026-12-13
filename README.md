@@ -127,5 +127,3 @@ This project helps:
 
 Surya Gautam
 
-🔗 GitHub: https://github.com/surya999610
-
